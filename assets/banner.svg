@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Lukelalalalll — AI Systems and Backend Engineering">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0a1026"/>
+      <stop offset="100%" stop-color="#111033"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="78%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="lineCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="lineViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="52%" r="38%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCenter" cx="50%" cy="42%" r="30%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#64748b" fill-opacity="0.22"/>
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.0" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nodeGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="16" ry="16"/>
+    </clipPath>
+
+    <!-- Left Neural Flow Paths -->
+    <path id="lp1" d="M 55 85 L 145 118 L 245 78 L 325 148"/>
+    <path id="lp2" d="M 48 168 L 145 118 L 235 178 L 325 148"/>
+    <path id="lp3" d="M 70 242 L 162 225 L 235 178 L 320 228"/>
+    <path id="lp4" d="M 48 168 L 162 225 L 265 256"/>
+
+    <!-- Right Neural Flow Paths -->
+    <path id="rp1" d="M 875 152 L 962 84 L 1058 124 L 1148 80"/>
+    <path id="rp2" d="M 875 152 L 965 182 L 1058 124 L 1152 174"/>
+    <path id="rp3" d="M 885 232 L 965 182 L 1050 232 L 1138 248"/>
+    <path id="rp4" d="M 962 84 L 1046 180 L 1138 248"/>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Ambient Glows -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowRight)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowCenter)"/>
+
+    <!-- Subtle Scanline Bar -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#borderGrad)" opacity="0.55">
+      <animate attributeName="y" values="-10;330" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.1;0.9;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Corner Tech Brackets -->
+    <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.55">
+      <path d="M 24 44 L 24 24 L 44 24"/>
+      <path d="M 1156 24 L 1176 24 L 1176 44"/>
+      <path d="M 24 276 L 24 296 L 44 296"/>
+      <path d="M 1156 296 L 1176 296 L 1176 276"/>
+    </g>
+
+    <!-- Left Neural Network -->
+    <g fill="none" stroke="url(#lineCyan)" stroke-width="1.2">
+      <use href="#lp1"/>
+      <use href="#lp2"/>
+      <use href="#lp3"/>
+      <use href="#lp4"/>
+      <line x1="145" y1="118" x2="162" y2="225" stroke-opacity="0.35"/>
+      <line x1="245" y1="78" x2="235" y2="178" stroke-opacity="0.35"/>
+    </g>
+
+    <!-- Animated Signal Packets (Left) -->
+    <g filter="url(#nodeGlow)">
+      <circle r="2.8" fill="#38bdf8">
+        <animateMotion dur="4.2s" repeatCount="indefinite">
+          <mpath href="#lp1"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.4" fill="#818cf8">
+        <animateMotion dur="5.1s" begin="1.1s" repeatCount="indefinite">
+          <mpath href="#lp2"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.4" fill="#c084fc">
+        <animateMotion dur="4.8s" begin="2.0s" repeatCount="indefinite">
+          <mpath href="#lp3"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- Left Nodes -->
+    <g filter="url(#nodeGlow)">
+      <circle cx="55" cy="85" r="3.5" fill="#38bdf8"/>
+      <circle cx="48" cy="168" r="3" fill="#60a5fa"/>
+      <circle cx="70" cy="242" r="3.2" fill="#818cf8"/>
+      <circle cx="145" cy="118" r="4.5" fill="#38bdf8">
+        <animate attributeName="r" values="4.2;5.8;4.2" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="162" cy="225" r="4" fill="#818cf8"/>
+      <circle cx="245" cy="78" r="3.5" fill="#7dd3fc"/>
+      <circle cx="235" cy="178" r="4.8" fill="#a78bfa">
+        <animate attributeName="r" values="4.4;6.0;4.4" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="265" cy="256" r="2.8" fill="#c084fc"/>
+      <circle cx="325" cy="148" r="3.5" fill="#38bdf8" opacity="0.8"/>
+      <circle cx="320" cy="228" r="2.8" fill="#818cf8" opacity="0.7"/>
+    </g>
+
+    <!-- Right Neural Network -->
+    <g fill="none" stroke="url(#lineViolet)" stroke-width="1.2">
+      <use href="#rp1"/>
+      <use href="#rp2"/>
+      <use href="#rp3"/>
+      <use href="#rp4"/>
+      <line x1="962" y1="84" x2="965" y2="182" stroke-opacity="0.35"/>
+      <line x1="1058" y1="124" x2="1050" y2="232" stroke-opacity="0.35"/>
+    </g>
+
+    <!-- Animated Signal Packets (Right) -->
+    <g filter="url(#nodeGlow)">
+      <circle r="2.8" fill="#c084fc">
+        <animateMotion dur="4.5s" begin="0.6s" repeatCount="indefinite">
+          <mpath href="#rp1"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.5" fill="#38bdf8">
+        <animateMotion dur="5.2s" begin="1.7s" repeatCount="indefinite">
+          <mpath href="#rp2"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.3" fill="#818cf8">
+        <animateMotion dur="4.9s" begin="0.2s" repeatCount="indefinite">
+          <mpath href="#rp3"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- Right Nodes -->
+    <g filter="url(#nodeGlow)">
+      <circle cx="875" cy="152" r="3.5" fill="#818cf8" opacity="0.8"/>
+      <circle cx="885" cy="232" r="2.8" fill="#c084fc" opacity="0.7"/>
+      <circle cx="962" cy="84" r="4.4" fill="#c084fc">
+        <animate attributeName="r" values="4.0;5.6;4.0" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="965" cy="182" r="4.8" fill="#818cf8">
+        <animate attributeName="r" values="4.3;5.8;4.3" dur="4.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1058" cy="124" r="4.2" fill="#38bdf8"/>
+      <circle cx="1046" cy="180" r="3.0" fill="#a78bfa"/>
+      <circle cx="1050" cy="232" r="3.8" fill="#c084fc"/>
+      <circle cx="1148" cy="80" r="3.2" fill="#38bdf8"/>
+      <circle cx="1152" cy="174" r="3.6" fill="#818cf8"/>
+      <circle cx="1138" cy="248" r="3.2" fill="#e879f9"/>
+    </g>
+
+    <!-- Top Status Pill -->
+    <g>
+      <rect x="454" y="54" width="292" height="28" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="476" cy="68" r="3.8" fill="#22d3ee" filter="url(#nodeGlow)">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="608" y="72.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="1.4" fill="#93c5fd">
+        AI SYSTEMS · AGENTS · BACKEND
+      </text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="600" y="156" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-0.6" fill="url(#titleGrad)" filter="url(#softGlow)">
+      Lukelalalalll
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="196" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15.5" font-weight="400" letter-spacing="0.4" fill="#cbd5e1">
+      &gt; welcome to Lukelalalalll&apos;s GitHub_
+    </text>
+
+    <!-- Degree Pills -->
+    <g>
+      <rect x="336" y="226" width="248" height="32" rx="8" fill="#0f172a" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="460" y="246.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">
+        MSc Computer Science · <tspan fill="#38bdf8">CityU</tspan>
+      </text>
+
+      <rect x="600" y="226" width="264" height="32" rx="8" fill="#0f172a" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="732" y="246.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">
+        BEng Computer Engineering · <tspan fill="#a5b4fc">HKU</tspan>
+      </text>
+    </g>
+
+    <!-- Subtle Bottom Horizon Line -->
+    <line x1="120" y1="296" x2="1080" y2="296" stroke="url(#borderGrad)" stroke-width="1" opacity="0.35"/>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="2" y="2" width="1196" height="316" rx="16" ry="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
